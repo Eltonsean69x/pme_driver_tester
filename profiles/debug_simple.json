@@ -1,0 +1,15 @@
+{
+  "ip": "127.0.0.1",
+  "port": "502",
+  "slave_id": "1",
+  "address": "0",
+  "dtype": "UINT16",
+  "device_sf": "1",
+  "ct_primary": "0",
+  "ct_secondary": "0",
+  "vt_primary": "0",
+  "vt_secondary": "0",
+  "pme_sf": "1",
+  "pme_displayed": "",
+  "poll_interval": "500"
+}

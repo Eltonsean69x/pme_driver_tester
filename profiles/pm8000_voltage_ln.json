@@ -1,0 +1,15 @@
+{
+  "ip": "192.168.1.50",
+  "port": "502",
+  "slave_id": "1",
+  "address": "3000",
+  "dtype": "FLOAT32_BEBE",
+  "device_sf": "1",
+  "ct_primary": "0",
+  "ct_secondary": "0",
+  "vt_primary": "4160",
+  "vt_secondary": "120",
+  "pme_sf": "1",
+  "pme_displayed": "240.1",
+  "poll_interval": "1000"
+}

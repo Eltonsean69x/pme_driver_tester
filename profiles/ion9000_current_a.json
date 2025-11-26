@@ -1,0 +1,15 @@
+{
+  "ip": "10.1.2.35",
+  "port": "502",
+  "slave_id": "100",
+  "address": "5000",
+  "dtype": "FLOAT32_SWAP",
+  "device_sf": "1",
+  "ct_primary": "4000",
+  "ct_secondary": "5",
+  "vt_primary": "0",
+  "vt_secondary": "0",
+  "pme_sf": "1",
+  "pme_displayed": "3200",
+  "poll_interval": "500"
+}

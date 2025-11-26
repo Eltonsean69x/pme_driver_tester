@@ -1,0 +1,15 @@
+{
+  "ip": "192.168.10.20",
+  "port": "7700",
+  "slave_id": "1",
+  "address": "8000",
+  "dtype": "INT32_SWAP",
+  "device_sf": "0.01",
+  "ct_primary": "5000",
+  "ct_secondary": "5",
+  "vt_primary": "13800",
+  "vt_secondary": "120",
+  "pme_sf": "1",
+  "pme_displayed": "123456.78",
+  "poll_interval": "5000"
+}
